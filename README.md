@@ -8,7 +8,10 @@
     !Before using any AI tools remember to read and check the Terms and Conditions / Privacy policy. Especially for using your personal pictures!
     <br />
 </div>
-
+## Find More Tools
+[Top 10 Best AI Social Media Content Creation Tools in 2025](https://shantun.medium.com/top-10-best-ai-social-media-content-creation-tools-in-2025-4ef4dcd0b68e)
+[7 AI Tools That Will Make You a 10X Developer Student](https://blog.stackademic.com/7-ai-tools-that-will-make-you-a-10x-developer-student-9226301622e4)
+[10 Powerful ChatGPT Prompts for ML Projects](https://medium.com/10-best-picks/10-powerful-chatgpt-prompts-for-ml-projects-e2401ead9cfb)
 
 ## Index
 
